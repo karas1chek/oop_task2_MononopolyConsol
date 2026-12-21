@@ -1,6 +1,13 @@
-import vsu.cs.oop.task2.monopoly.config.*;
-import vsu.cs.oop.task2.monopoly.engine.GameEngine;
-import vsu.cs.oop.task2.monopoly.strategy.*;
+
+
+import config.GameConfig;
+import config.GameConfigLoader;
+import config.XmlGameConfigLoader;
+import engine.GameEngine;
+import strategy.ConsoleStrategyFactory;
+import strategy.PlayerStrategy;
+import strategy.RandomStrategyFactory;
+import strategy.StrategyFactory;
 
 import java.io.InputStream;
 import java.io.PrintStream;

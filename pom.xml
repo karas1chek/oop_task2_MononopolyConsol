@@ -7,7 +7,15 @@
     <groupId>vsu.cs.oop.task2</groupId>
     <artifactId>MonopolyConsole</artifactId>
     <version>1.0-SNAPSHOT</version>
+<dependencies>
+    <dependency>
 
+        <groupId>vsu.cs.oop.task2</groupId>
+        <artifactId>MonopolyLib</artifactId>
+        <version>1.0-SNAPSHOT</version>
+    </dependency>
+
+</dependencies>
     <properties>
         <maven.compiler.source>24</maven.compiler.source>
         <maven.compiler.target>24</maven.compiler.target>

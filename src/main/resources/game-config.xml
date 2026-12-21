@@ -1,0 +1,22 @@
+<monopoly name="Mini Monopoly" startMoney="1500" jailFine="50">
+  <cell type="START"       name="Старт"              description="Получите $200" amount="200"/>
+  <cell type="PROPERTY"    name="Улица Пушкина"      description="Коричневая"    price="60"  rent="10"/>
+  <cell type="CHANCE"      name="Шанс"               description="Взять карту"/>
+  <cell type="PROPERTY"    name="Улица Ленина"       description="Коричневая"    price="60"  rent="10"/>
+  <cell type="TAX"         name="Налог"              description="Заплатите $100" amount="100"/>
+  <cell type="PROPERTY"    name="Проспект Мира"      description="Голубая"       price="100" rent="20"/>
+  <cell type="JAIL"        name="Тюрьма"             description="Просто посещение"/>
+  <cell type="PROPERTY"    name="Арбат"              description="Розовая"       price="140" rent="25"/>
+  <cell type="CHANCE"      name="Шанс"               description="Взять карту"/>
+  <cell type="PROPERTY"    name="Тверская"           description="Розовая"       price="140" rent="25"/>
+  <cell type="FREE_PARKING" name="Бесплатная парковка" description="Отдых"/>
+  <cell type="PROPERTY"    name="Невский проспект"   description="Красная"       price="200" rent="35"/>
+  <cell type="GO_TO_JAIL"  name="В тюрьму"           description="Отправляйтесь в тюрьму"/>
+  <cell type="PROPERTY"    name="Рублёвка"           description="Золотая"       price="300" rent="50"/>
+
+  <card text="Банк ошибся в вашу пользу. Получите $100" action="RECEIVE" value="100"/>
+  <card text="Оплатите лечение. Заплатите $50" action="PAY" value="50"/>
+  <card text="Вернитесь на Старт" action="MOVE_TO" value="0"/>
+  <card text="Отправляйтесь в тюрьму" action="GO_TO_JAIL" value="0"/>
+  <card text="Вы выиграли лотерею. Получите $150" action="RECEIVE" value="150"/>
+</monopoly>
